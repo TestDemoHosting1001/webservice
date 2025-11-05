@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|c:\\users\\ranjeet.yadav\\source\\repos\\microservicesprojectapi\\microservicesprojectapi\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|solutionrelative:microservicesprojectapi\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|c:\\users\\ranjeet.yadav\\source\\repos\\microservicesprojectapi\\microservicesprojectapi\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|solutionrelative:microservicesprojectapi\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|c:\\users\\ranjeet.yadav\\source\\repos\\microservicesprojectapi\\microservicesprojectapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|solutionrelative:microservicesprojectapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|c:\\users\\ranjeet.yadav\\source\\repos\\microservicesprojectapi\\microservicesprojectapi\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|solutionrelative:microservicesprojectapi\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|c:\\users\\ranjeet.yadav\\source\\repos\\microservicesprojectapi\\microservicesprojectapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|solutionrelative:microservicesprojectapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|c:\\users\\ranjeet.yadav\\source\\repos\\microservicesprojectapi\\microservicesprojectapi\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|solutionrelative:microservicesprojectapi\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|c:\\users\\ranjeet.yadav\\source\\repos\\microservicesprojectapi\\microservicesprojectapi\\servicebusiness\\chatservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|solutionrelative:microservicesprojectapi\\servicebusiness\\chatservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|c:\\users\\ranjeet.yadav\\source\\repos\\microservicesprojectapi\\microservicesprojectapi\\iservicebusiness\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B198EB0-3751-478D-B2B7-2076EEE4F957}|MicroservicesProjectAPI\\MicroservicesProjectAPI.csproj|solutionrelative:microservicesprojectapi\\iservicebusiness\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\Models\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "MicroservicesProjectAPI\\Models\\ChatMessage.cs",
+              "ToolTip": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\Models\\ChatMessage.cs",
+              "RelativeToolTip": "MicroservicesProjectAPI\\Models\\ChatMessage.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:30:54.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\ChatHub.cs",
+              "RelativeDocumentMoniker": "MicroservicesProjectAPI\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\ChatHub.cs",
+              "RelativeToolTip": "MicroservicesProjectAPI\\ChatHub.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:09:55.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "MicroservicesProjectAPI\\Controllers\\ChatController.cs",
+              "ToolTip": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "MicroservicesProjectAPI\\Controllers\\ChatController.cs",
+              "ViewState": "AQIAACoAAAAAAAAAAAAQwD0AAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T07:01:15.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChatService .cs",
+              "DocumentMoniker": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\ServiceBusiness\\ChatService .cs",
+              "RelativeDocumentMoniker": "MicroservicesProjectAPI\\ServiceBusiness\\ChatService .cs",
+              "ToolTip": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\ServiceBusiness\\ChatService .cs",
+              "RelativeToolTip": "MicroservicesProjectAPI\\ServiceBusiness\\ChatService .cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAowAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T06:59:26.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\IServiceBusiness\\IUserService.cs",
+              "RelativeDocumentMoniker": "MicroservicesProjectAPI\\IServiceBusiness\\IUserService.cs",
+              "ToolTip": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\IServiceBusiness\\IUserService.cs",
+              "RelativeToolTip": "MicroservicesProjectAPI\\IServiceBusiness\\IUserService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAIAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T05:33:54.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\Program.cs",
+              "RelativeDocumentMoniker": "MicroservicesProjectAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\Program.cs",
+              "RelativeToolTip": "MicroservicesProjectAPI\\Program.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAABcAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:54:52.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "MicroservicesProjectAPI\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "MicroservicesProjectAPI\\ExceptionMiddleware.cs",
+              "ViewState": "AQIAACwAAAAAAAAAAAAwwA4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:53:35.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "MicroservicesProjectAPI\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\ranjeet.yadav\\source\\repos\\MicroservicesProjectAPI\\MicroservicesProjectAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "MicroservicesProjectAPI\\Controllers\\UserController.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAgwB0AAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:52:20.139Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
